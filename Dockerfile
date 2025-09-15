@@ -9,7 +9,7 @@ COPY packages ./packages
 
 # Add Python packages
 RUN pip3 install -r requirements.txt && pip3 install typing-extensions --upgrade
-RUN pip3 install packages/hcc2sdk-0.1.0-py3-none-any.whl
+RUN pip3 install packages/hcc2sdk-0.1.1-py3-none-any.whl
 
 # Uninstall pip (pip is installed into /usr/local/lib/python3.12/site-packages/pip & is not needed on the target)
 RUN pip3 uninstall -y pip
